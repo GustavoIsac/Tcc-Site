@@ -1,0 +1,498 @@
+:root {
+  --c1: #BFBFBF;
+  --c2: #8C8C8C;
+  --c3: #595959;
+  --c4: #262626;
+  --c5: #0D0D0D;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--c5);
+  color: var(--c1);
+  line-height: 1.7;
+}
+
+/* ===================================
+   HERO — PRIMEIRA EXPERIÊNCIA
+=================================== */
+.hero {
+  height: 100vh;
+  position: relative;
+  background: url("../img/hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8vw;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(13,13,13,0.7),
+    rgba(13,13,13,0.95)
+  );
+}
+
+.hero-content {
+  position: relative;
+  max-width: 760px;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: var(--c2);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.hero h1 span {
+  color: var(--c2);
+  font-weight: normal;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  max-width: 620px;
+  color: var(--c2);
+}
+
+/* INDICADOR DE SCROLL */
+.scroll-indicator {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--c2);
+  z-index: 2;
+}
+
+.mouse {
+  width: 26px;
+  height: 42px;
+  border: 2px solid var(--c2);
+  border-radius: 20px;
+  margin: 8px auto 0;
+  position: relative;
+}
+
+.wheel {
+  width: 4px;
+  height: 8px;
+  background: var(--c2);
+  border-radius: 2px;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scroll 1.6s infinite;
+}
+
+@keyframes scroll {
+  0% { opacity: 0; top: 8px; }
+  40% { opacity: 1; }
+  100% { opacity: 0; top: 20px; }
+}
+
+/* ===================================
+   SEÇÕES
+=================================== */
+section {
+  padding: 90px 8vw;
+}
+
+.dark {
+  background: var(--c4);
+}
+
+h2 {
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+  border-left: 4px solid var(--c3);
+  padding-left: 15px;
+}
+
+p {
+  color: var(--c2);
+}
+
+/* INTRO COM IMAGEM */
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.intro img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* ===================================
+   CARDS
+=================================== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: var(--c4);
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--c3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.7);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+}
+
+.card span {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--c2);
+}
+
+/* ===================================
+   IMAGE BREAK
+=================================== */
+.image-break {
+  padding: 0 8vw 90px;
+}
+
+.image-break img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+
+/* ===================================
+   TABELA
+=================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 40px;
+}
+
+th, td {
+  border: 1px solid var(--c3);
+  padding: 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--c4);
+  color: var(--c1);
+}
+
+/* ===================================
+   PROTEÇÃO
+=================================== */
+.protection {
+  margin-top: 30px;
+  list-style: none;
+}
+
+.protection li {
+  margin-bottom: 12px;
+  padding-left: 18px;
+  position: relative;
+  color: var(--c2);
+}
+
+.protection li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--c1);
+}
+
+/* ===================================
+   CASO REAL
+=================================== */
+.case p {
+  max-width: 900px;
+  margin-bottom: 14px;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 0.8rem;
+  color: var(--c2);
+  border-top: 1px solid var(--c3);
+}
+
+/* ===================================
+   SCROLL REVEAL
+=================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===================================
+   RESPONSIVO
+=================================== */
+@media (max-width: 900px) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* ===================================
+   GAME — ISOLADO E COMPACTO
+=================================== */
+
+.game-wrapper {
+  padding: 60px 8vw;
+  background: var(--c5);
+}
+
+.game {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 32px;
+
+  background: var(--c4);
+  border: 1px solid var(--c3);
+  border-radius: 14px;
+
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+}
+
+/* BLOCO ESQUERDO */
+.game-header .tag {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--c2);
+}
+
+.game-header h1 {
+  font-size: 20px;
+  margin: 10px 0;
+  color: var(--c1);
+}
+
+.game-header p {
+  font-size: 13px;
+  color: var(--c2);
+  max-width: 420px;
+}
+
+/* INPUT + BOTÃO */
+.input-area {
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  background: var(--c5);
+  border: 1px solid var(--c3);
+  color: var(--c1);
+  font-size: 14px;
+}
+
+.input-area input:focus {
+  outline: none;
+  border-color: var(--c2);
+}
+
+.input-area button {
+  padding: 0 18px;
+  background: var(--c3);
+  color: var(--c1);
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.input-area button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* BLOCO DIREITO — REGRAS */
+.rules h2 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: var(--c1);
+}
+
+.rules ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+}
+
+.rules li {
+  font-size: 12px;
+  padding: 6px 8px;
+  background: var(--c5);
+  border-left: 3px solid var(--c3);
+  color: var(--c2);
+}
+
+.rules li.valid {
+  border-color: var(--c2);
+  color: var(--c1);
+}
+
+/* FORÇA DA SENHA */
+.strength {
+  grid-column: 1 / -1;
+  margin-top: 16px;
+}
+
+.bar {
+  width: 100%;
+  height: 5px;
+  background: var(--c3);
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: var(--c2);
+  transition: width 0.3s ease;
+}
+
+.strength span {
+  font-size: 11px;
+  color: var(--c2);
+}
+
+/* RESULTADO */
+.result {
+  grid-column: 1 / -1;
+  display: none;
+  text-align: center;
+  margin-top: 16px;
+}
+
+.result.show {
+  display: block;
+}
+
+.result h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: var(--c1);
+}
+
+.result p {
+  font-size: 12px;
+  color: var(--c2);
+}
+
+.result button {
+  padding: 8px 16px;
+  background: var(--c3);
+  color: var(--c1);
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+  }
+
+  .rules ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+.password-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  background: var(--c5);
+  border: 1px solid var(--c3);
+  color: var(--c1);
+  font-size: 14px;
+}
+
+.password-wrapper input:focus {
+  outline: none;
+  border-color: var(--c2);
+}
+
+#togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--c2);
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+}
+
+#togglePassword:hover {
+  color: var(--c1);
+}

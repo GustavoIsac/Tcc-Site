@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Como Hackers Invadem Sistemas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS PRINCIPAL -->
+  <link rel="stylesheet" href="assets/style/style.css">
+
+  <link rel="icon" type="image/png" href="assets/icon/seguranca.png">
+
+</head>
+<body>
+
+<!-- SEÇÃO 1 — HOME -->
+<header class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <span class="hero-tag">DESENVOLVIMENTO DE SISTEMAS  • SEGURANÇA DA INFORMAÇÃO</span>
+
+    <h1>
+      O ataque<br>
+      <span>não começa no sistema</span><br>
+      começa na mente
+    </h1>
+
+    <p>
+      Compreenda como ataques cibernéticos exploram vulnerabilidades técnicas, humanas e psicológicas, e conheça estratégias eficazes de defesa no cenário digital atual, incluindo a criação de senhas resistentes a ataques de força bruta.
+    </p>
+
+    <br>
+    <p>
+
+      
+    </p>
+
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Role para baixo</span>
+    <div class="mouse"><div class="wheel"></div></div>
+  </div>
+</header>
+
+<!-- SEÇÃO 2 — MÉTODOS DE INVASÃO -->
+<section class="reveal dark">
+  <h2>Métodos de Invasão</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Scanning</h3>
+      <p>Processo de varredura utilizado para identificar portas abertas, serviços ativos e possíveis vulnerabilidades em um sistema.</p>
+      <span>Exemplo: descobrir que a porta 22 (SSH) está aberta.</span>
+    </div>
+
+    <div class="card">
+      <h3>SQL Injection</h3>
+      <p>Exploração de falhas em consultas SQL que permite acessar, modificar ou excluir dados de bancos de dados.</p>
+      <span>Exemplo: burlar um login usando código SQL.</span>
+    </div>
+
+    <div class="card">
+      <h3>XSS</h3>
+      <p>Injeção de scripts maliciosos em páginas web para roubo de dados ou sequestro de sessões.</p>
+      <span>Exemplo: capturar cookies do usuário.</span>
+    </div>
+
+    <div class="card">
+      <h3>Engenharia Social</h3>
+      <p>Manipulação psicológica para induzir pessoas a revelar informações confidenciais.</p>
+      <span>Exemplo: falso suporte técnico.</span>
+    </div>
+
+    <div class="card">
+      <h3>Força Bruta</h3>
+      <p>Tentativas automáticas de diversas combinações de senha até encontrar a correta.</p>
+      <span>Exemplo: ataque a senhas fracas.</span>
+    </div>
+
+    <div class="card">
+      <h3>Phishing</h3>
+      <p>Mensagens falsas enviadas para enganar usuários e roubar credenciais.</p>
+      <span>Exemplo: e-mail falso de banco.</span>
+    </div>
+
+    <div class="card">
+      <h3>Ransomware</h3>
+      <p>Malware que criptografa arquivos e exige pagamento para restaurar o acesso.</p>
+      <span>Exemplo: bloqueio de dados corporativos.</span>
+    </div>
+
+    <div class="card">
+      <h3>Ataques a APIs</h3>
+      <p>Exploração de endpoints mal protegidos para acessar dados sensíveis.</p>
+      <span>Exemplo: API sem autenticação.</span>
+    </div>
+
+    <div class="card">
+      <h3>Vulnerabilidades CVE</h3>
+      <p>Falhas de segurança documentadas publicamente e exploradas por atacantes.</p>
+      <span>Exemplo: sistema desatualizado.</span>
+    </div>
+
+    <div class="card">
+      <h3>Exploits Automatizados</h3>
+      <p>Ferramentas que exploram vulnerabilidades de forma automática e em larga escala.</p>
+      <span>Exemplo: ataque em massa a servidores.</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- SEÇÃO 3 — FERRAMENTAS -->
+<section class="reveal">
+  <h2>Ferramentas Usadas por Hackers</h2>
+
+  <table>
+    <tr>
+      <th>Ferramenta</th>
+      <th>Para que serve</th>
+      <th>Como ajuda no ataque</th>
+      <th>Medidas de defesa</th>
+    </tr>
+
+    <tr>
+      <td>Nmap</td>
+      <td>Varredura de portas e serviços</td>
+      <td>Identifica alvos vulneráveis</td>
+      <td>Firewall e portas fechadas</td>
+    </tr>
+
+    <tr>
+      <td>Burp Suite</td>
+      <td>Testes de segurança web</td>
+      <td>Intercepta requisições HTTP</td>
+      <td>Validações no back-end</td>
+    </tr>
+
+    <tr>
+      <td>Metasploit</td>
+      <td>Exploração de falhas</td>
+      <td>Automatiza ataques</td>
+      <td>Sistemas atualizados</td>
+    </tr>
+
+    <tr>
+      <td>Kali Linux</td>
+      <td>Sistema para testes</td>
+      <td>Centraliza ferramentas</td>
+      <td>Monitoramento contínuo</td>
+    </tr>
+
+    <tr>
+      <td>Wireshark</td>
+      <td>Análise de tráfego</td>
+      <td>Captura dados não criptografados</td>
+      <td>Criptografia de dados</td>
+    </tr>
+
+    <tr>
+      <td>Hydra</td>
+      <td>Ataques de força bruta</td>
+      <td>Quebra senhas automaticamente</td>
+      <td>MFA e bloqueio de tentativas</td>
+    </tr>
+  </table>
+</section>
+
+<!-- SEÇÃO 4 — PROTEÇÃO -->
+<section class="reveal dark">
+  <h2>Como Proteger um Sistema</h2>
+
+  <ul class="protection">
+    <li><strong>Aplicar updates:</strong> Atualizações corrigem falhas conhecidas e reduzem riscos de invasão.</li>
+    <li><strong>MFA:</strong> Adiciona uma camada extra de autenticação, dificultando acessos não autorizados.</li>
+    <li><strong>Firewalls:</strong> Controlam o tráfego de rede e bloqueiam acessos indevidos.</li>
+    <li><strong>Senhas fortes:</strong> Dificultam ataques de força bruta.</li>
+    <li><strong>Criptografia:</strong> Protege dados mesmo em caso de vazamento.</li>
+    <li><strong>Limitar portas:</strong> Reduz a superfície de ataque.</li>
+    <li><strong>Validações no back-end:</strong> Evitam injeções de código.</li>
+    <li><strong>Prepared Statements:</strong> Protegem bancos de dados contra SQL Injection.</li>
+    <li><strong>Backups:</strong> Garantem recuperação após ataques.</li>
+    <li><strong>Políticas de acesso:</strong> Limitam privilégios e reduzem danos.</li>
+  </ul>
+</section>
+
+<!-- SEÇÃO 5 — CASO REAL -->
+<section class="reveal case">
+  <h2>Ataque Hacker WannaCry (2017)</h2>
+
+  <p><strong>O que aconteceu:</strong> 
+    O WannaCry foi um dos maiores ataques cibernéticos já registrados, ocorrido em maio de 2017, afetando computadores em mais de 150 países. Trata-se de um ataque do tipo ransomware, no qual os arquivos da vítima são criptografados e um resgate em Bitcoin foi exigido para a liberação dos dados.</p>
+  
+  <p><strong>Como o ataque funcionava:</strong> 
+    O WannaCry explorava uma vulnerabilidade crítica no sistema operacional Windows, conhecida como <strong>EternalBlue</strong>. Essa falha estava relacionada ao protocolo SMB (Server Message Block), utilizado para compartilhamento de arquivos em redes.</p>
+  <p>
+    A vulnerabilidade permitia execução remota de código, ou seja, o atacante conseguia infectar o computador sem interação do usuário, bastando que a máquina estivesse conectada à rede e sem as atualizações de segurança aplicadas.
+    <br>
+    Após infectar um computador, o malware se comportava como um worm, se espalhando automaticamente para outros dispositivos vulneráveis na mesma rede ou pela internet.
+  </p>
+
+  <h2>O que o WannaCry fazia no sistema</h2>
+
+  <p>
+    <strong>Comportamento do malware:</strong>
+    Após a infecção, o WannaCry criptografava arquivos pessoais e corporativos utilizando
+    criptografia forte (<strong>AES</strong> e <strong>RSA</strong>), bloqueando completamente o
+    acesso aos dados do sistema comprometido.
+  </p>
+
+  <p>
+    O malware exibia uma mensagem exigindo o pagamento de um resgate em
+    <strong>Bitcoin</strong> e estabelecia um prazo limite. Caso o pagamento não fosse
+    realizado dentro do tempo determinado, os arquivos eram permanentemente apagados.
+  </p>
+
+  <h2>Principais falhas exploradas</h2>
+
+  <p>
+    <strong>Vulnerabilidades identificadas:</strong>
+    O ataque explorou sistemas Windows desatualizados, incluindo versões antigas e sem
+    suporte, como o <strong>Windows XP</strong>, que não possuíam correções de segurança
+    aplicadas.
+  </p>
+
+  <p>
+    Além disso, a ausência de políticas de <strong>patch management</strong>, a falta de
+    backups regulares e a inexistência de segmentação de rede contribuíram diretamente
+    para a rápida disseminação do malware.
+  </p>
+
+  <h2>Impactos do ataque</h2>
+
+  <p>
+    <strong>Consequências globais:</strong>
+    O WannaCry causou grandes prejuízos financeiros e operacionais. Hospitais do sistema
+    público do Reino Unido (<strong>NHS</strong>) tiveram atendimentos suspensos, empresas
+    ficaram paralisadas e órgãos governamentais tiveram seus sistemas indisponíveis.
+    O prejuízo global foi estimado em bilhões de dólares.
+  </p>
+
+  <h2>A solução e contenção do ataque</h2>
+
+  <p>
+    <strong>Interrupção da propagação:</strong>
+    A contenção do WannaCry ocorreu quando um pesquisador de segurança identificou um
+    <strong>“kill switch”</strong>, um domínio específico que, ao ser acessado pelo malware,
+    fazia com que ele interrompesse sua propagação automaticamente.
+  </p>
+
+  <p>
+    Após o registro desse domínio, a disseminação do ataque foi drasticamente reduzida.
+    Em paralelo, a Microsoft lançou atualizações emergenciais de segurança, inclusive
+    para versões antigas do Windows, e organizações reforçaram suas políticas de
+    atualização, backup offline e segmentação de redes.
+  </p>
+
+  <h2>Lições aprendidas</h2>
+
+  <p>
+    <strong>Conclusão:</strong>
+    O ataque WannaCry demonstrou que a maior vulnerabilidade nem sempre está no software,
+    mas na falta de atualização e prevenção. Ele reforçou a importância de manter sistemas
+    atualizados, aplicar correções de segurança rapidamente, investir em conscientização
+    em segurança da informação e não depender apenas de soluções reativas.
+  </p>
+  
+</section>
+
+<!-- ===== MINI GAME — DESAFIO DA SENHA ===== -->
+<section class="game-wrapper reveal">
+  <section class="game-wrapper reveal">
+  <div class="game">
+
+    <!-- COLUNA ESQUERDA -->
+    <div class="game-header">
+      <span class="tag">MINI GAME • SENHA FORTE</span>
+      <h1>Desafio da Senha Forte</h1>
+      <p>
+        Crie uma senha que resista a ferramentas hackers utilizadas com o objetivo facilitar a invasão.
+        Cada regra representa uma camada de proteção.
+      </p>
+
+      <div class="input-area">
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="password"
+            placeholder="Digite sua senha..."
+          />
+          <button
+            type="button"
+            id="togglePassword"
+            aria-label="Mostrar senha"
+          >
+            👁
+          </button>
+        </div>
+
+        <button id="checkBtn" disabled>Validar</button>
+      </div>
+
+      <div class="strength">
+        <div class="bar">
+          <div class="fill" id="strengthFill"></div>
+        </div>
+        <span id="strengthText">Força da senha</span>
+      </div>
+    </div>
+
+    <!-- COLUNA DIREITA -->
+    <div class="rules">
+      <h2>Requisitos de Segurança</h2>
+      <ul id="rulesList"></ul>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="result" id="result">
+      <h3 id="resultTitle"></h3>
+      <p id="resultText"></p>
+      <button id="resetBtn">Reiniciar</button>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  Trabalho acadêmico — Cibersegurança
+  <p>
+    Conteúdo desenvolvido por alunos com base em pesquisas realizadas na internet, utilizando fontes confiáveis e reconhecidas.
+  </p>
+  <p>
+    O conteúdo deste site foi projetado para visualização em ambiente desktop.
+    A experiência em dispositivos móveis pode apresentar inconsistências visuais.
+  </p>
+</footer>
+
+<!-- JS PRINCIPAL -->
+<script src="javascript/script.js"></script>
+
+
+</body>
+</html>
