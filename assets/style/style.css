@@ -278,19 +278,6 @@ footer {
 }
 
 /* ===================================
-   RESPONSIVO
-=================================== */
-@media (max-width: 900px) {
-  .intro {
-    grid-template-columns: 1fr;
-  }
-
-  .hero h1 {
-    font-size: 2.4rem;
-  }
-}
-
-/* ===================================
    GAME — ISOLADO E COMPACTO
 =================================== */
 
@@ -450,17 +437,7 @@ footer {
   font-size: 12px;
 }
 
-/* RESPONSIVO */
-@media (max-width: 900px) {
-  .game {
-    grid-template-columns: 1fr;
-  }
-
-  .rules ul {
-    grid-template-columns: 1fr;
-  }
-}
-
+/* PASSWORD WRAPPER */
 .password-wrapper {
   position: relative;
   flex: 1;
@@ -495,4 +472,319 @@ footer {
 
 #togglePassword:hover {
   color: var(--c1);
+}
+
+/* ===================================
+   RESPONSIVO
+=================================== */
+
+/* Tablets e telas médias (768px - 900px) */
+@media (max-width: 900px) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  section {
+    padding: 70px 6vw;
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .game {
+    padding: 24px 28px;
+    gap: 28px;
+  }
+}
+
+/* Dispositivos móveis grandes (481px - 767px) */
+@media (max-width: 767px) {
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 60px 5vw;
+  }
+
+  .hero {
+    padding: 0 5vw;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  .game-wrapper {
+    padding: 50px 5vw;
+  }
+
+  .game {
+    grid-template-columns: 1fr;
+    padding: 20px 24px;
+    gap: 24px;
+  }
+
+  .rules ul {
+    grid-template-columns: 1fr;
+  }
+
+  .input-area {
+    flex-direction: column;
+  }
+
+  .input-area button {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+/* Dispositivos móveis médios (376px - 480px) */
+@media (max-width: 480px) {
+  .hero {
+    padding: 0 4vw;
+    height: auto;
+    min-height: 100vh;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .hero h1 {
+    font-size: 1.75rem;
+    margin-bottom: 18px;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+    margin-bottom: 14px;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  section {
+    padding: 50px 4vw;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+    padding-left: 12px;
+  }
+
+  .scroll-indicator {
+    bottom: 25px;
+    font-size: 0.7rem;
+  }
+
+  .mouse {
+    width: 22px;
+    height: 36px;
+  }
+
+  .image-break {
+    padding: 0 4vw 60px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  .game-wrapper {
+    padding: 40px 4vw;
+  }
+
+  .game {
+    padding: 18px 20px;
+    gap: 20px;
+  }
+
+  .game-header h1 {
+    font-size: 18px;
+  }
+
+  .game-header p {
+    font-size: 12px;
+  }
+
+  .input-area input,
+  .password-wrapper input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .password-wrapper input {
+    padding-right: 35px;
+  }
+
+  #togglePassword {
+    font-size: 14px;
+    right: 8px;
+  }
+
+  .rules h2 {
+    font-size: 13px;
+  }
+
+  .rules li {
+    font-size: 11px;
+    padding: 5px 7px;
+  }
+
+  .result h3 {
+    font-size: 13px;
+  }
+
+  .result p {
+    font-size: 11px;
+  }
+
+  footer {
+    padding: 30px 20px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Dispositivos móveis pequenos (320px - 375px) */
+@media (max-width: 375px) {
+  .hero h1 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+
+  section {
+    padding: 40px 4vw;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    padding-left: 10px;
+    border-left-width: 3px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .game {
+    padding: 16px 18px;
+    gap: 18px;
+  }
+
+  .game-header h1 {
+    font-size: 17px;
+  }
+
+  .game-header .tag {
+    font-size: 10px;
+  }
+
+  .input-area {
+    margin-top: 14px;
+  }
+
+  .input-area input,
+  .password-wrapper input {
+    font-size: 12px;
+    padding: 9px;
+  }
+
+  .password-wrapper input {
+    padding-right: 32px;
+  }
+
+  .input-area button {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .rules li {
+    font-size: 10px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+
+  /* Tornar tabelas roláveis horizontalmente em telas muito pequenas */
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Landscape em dispositivos móveis */
+@media (max-height: 600px) and (orientation: landscape) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 60px 5vw;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  section {
+    padding: 50px 5vw;
+  }
 }
